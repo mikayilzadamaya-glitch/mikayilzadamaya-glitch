@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Maya 👋
 
-<!--
-**mikayilzadamaya-glitch/mikayilzadamaya-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Junior Data Analyst | Baku, Azerbaijan*
 
-Here are some ideas to get you started:
+I turn raw data into clear reports and dashboards. I have hands-on reporting experience and completed the Data Byte data analytics program (2026).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Analytics
+
+- *SQL (Oracle):* joins, reporting queries, star schema modeling
+- *Power BI:* dashboards and business reports
+- *Python:* data cleaning, analysis and visualization (pandas, seaborn, matplotlib)
+- *Excel:* reporting and data processing
+- *1C:* accounting and sales data
+
+## 🚀 Projects
+
+- [911 Calls Analysis](https://github.com/mikayilzadamaya-glitch/911-calls-analysis): exploratory analysis of 911 emergency call records (Python, pandas, seaborn)
+- [Bank Transactions Analysis](https://github.com/mikayilzadamaya-glitch/bank-transactions-analysis): data quality checks and cleaning for bank customers and transactions data (Python, pandas)
+- [Seaborn Visualization Practice](https://github.com/mikayilzadamaya-glitch/seaborn-visualization-practice): categorical, matrix and regression plots (Python, seaborn)
+
+## 🌐 Languages
+
+Azerbaijani (native), Russian (native), English (conversational)
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/maya-mikayilzada-7b9a3b423?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- Email: mikayilzadamaya@gmail.com
